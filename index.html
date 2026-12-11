@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Продажа доли 1/2 | Саратов, Новоузенская</title>
+    <title>3-комнатная квартира | Саратов, Новоузенская</title>
     <style>
         * {
             margin: 0;
@@ -293,12 +293,12 @@
 <body>
     <div class="container">
 
-        <!-- Первый экран: фото n1.jpg -->
+        <!-- Первый экран -->
         <div class="hero">
             <div class="hero-text">
-                <h1>Доля 1/2 в 3-комнатной квартире</h1>
+                <h1>3-комнатная квартира</h1>
                 <div class="address">Саратов, Новоузенская ул., 155/163 · Октябрьский р-н</div>
-                <div class="share-badge">продажа доли · свободная</div>
+                <div class="share-badge">свободная</div>
             </div>
         </div>
 
@@ -326,7 +326,6 @@
                     <p><strong>Саратов, Новоузенская ул., 155/163</strong></p>
                     <p>район <strong>Октябрьский</strong> · рядом ЖК «Царицынский», Октябрьское и Смирновское ущелья, 3-я советская больница</p>
                     
-                    <!-- Карта по координатам 51.535428, 45.973279 -->
                     <div class="map-container">
                         <iframe 
                             src="https://yandex.ru/map-widget/v1/?ll=45.973279,51.535428&z=17&pt=45.973279,51.535428,pmrdl" 
@@ -338,11 +337,11 @@
                 </div>
             </div>
 
-            <!-- Описание (обновленное) -->
+            <!-- Описание -->
             <div class="section">
                 <h2 class="section-title">📝 Описание</h2>
                 <div class="desc-text">
-                    <span class="highlight">доля (1/2) в квартире</span> <br>
+                    <span class="highlight">3-комнатная квартира</span> <br>
                     Теплая, есть газ и электричество, хороший линолеум на кухне и в коридоре.<br>
                     Домофон работает, можно сделать отдельный вход лестницей с торца.
                 </div>
@@ -363,7 +362,7 @@
                 </div>
             </div>
 
-            <!-- Фотогалерея (n1, n2, n3) -->
+            <!-- Фотогалерея -->
             <div class="section">
                 <h2 class="section-title">📷 Фотографии</h2>
                 <div class="gallery" id="gallery"></div>
@@ -391,7 +390,7 @@
             </div>
 
             <div class="footer">
-                📍 Саратов, Новоузенская ул., 155/163 · доля 1/2 в 3-к квартире · Октябрьский р-н
+                📍 Саратов, Новоузенская ул., 155/163 · 3-к квартира · Октябрьский р-н
             </div>
         </div>
     </div>
@@ -404,7 +403,6 @@
 
     <script>
         (function() {
-            // Новые фото: n1, n2, n3
             const images = [
                 'https://raw.githubusercontent.com/sana64/realestate/main/n1.webp',
                 'https://raw.githubusercontent.com/sana64/realestate/main/n2.webp',
@@ -432,7 +430,6 @@
                 gallery.appendChild(item);
             });
 
-            // форма
             document.getElementById('contactForm').addEventListener('submit', function(e) {
                 e.preventDefault();
                 alert('✅ Спасибо! Ваше сообщение отправлено (демо-режим). Владелец свяжется с вами.');
